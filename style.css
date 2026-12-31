@@ -1085,6 +1085,8 @@ div.center { margin-top: 34px; display: flex; flex-wrap: wrap; gap: 12px; justif
   .news { padding: 4px 16px; } .news div { grid-template-columns: 1fr; gap: 0; }
 }
 @media (max-width: 340px) { .mobile-bar .btn, .mobile-bar .btn-line { font-size: 13.5px; } .mobile-bar svg { display: none; } }
+.others p { margin: 0 0 14px; }
+.others .card-box a:not(.btn) { color: inherit; font-weight: 700; display: inline-block; padding: 8px 0; }
 .qa-a a { color: var(--main-dark); font-weight: 700; }
 .cta-btns { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
 .btn-white { background: #fff; color: var(--main-dark); }
