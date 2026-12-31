@@ -1046,6 +1046,7 @@ div.center { margin-top: 34px; display: flex; flex-wrap: wrap; gap: 12px; justif
   .ph5.n4 figure { grid-column: auto !important; }
 }
 
+.iryo { width: 100%; border-collapse: collapse; margin: 6px 0; } .iryo th, .iryo td { padding: 9px 4px; border-bottom: 1px solid var(--line); font-size: 15.5px; line-height: 1.5; text-align: left; } .iryo th { width: 7.5em; font-weight: 700; color: var(--main-dark); }
 /* 問い合わせの導線（2026-12-30・3施設共通） */
 .ans, .news { margin: 14px 0 12px; border-top: 1px solid var(--line); }
 .ans div, .news div { display: grid; grid-template-columns: 5.8em 1fr; gap: 10px; padding: 9px 0; border-bottom: 1px solid var(--line); }
